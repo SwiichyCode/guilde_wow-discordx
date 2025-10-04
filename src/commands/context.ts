@@ -12,14 +12,14 @@ export class Example {
     type: ApplicationCommandType.Message,
   })
   async messageHandler(
-    interaction: MessageContextMenuCommandInteraction,
+    interaction: MessageContextMenuCommandInteraction
   ): Promise<void> {
     await interaction.reply("I am user context handler");
   }
 
   @ContextMenu({ name: "user context", type: ApplicationCommandType.User })
   async userHandler(
-    interaction: UserContextMenuCommandInteraction,
+    interaction: UserContextMenuCommandInteraction
   ): Promise<void> {
     await interaction.reply("I am user context handler");
   }

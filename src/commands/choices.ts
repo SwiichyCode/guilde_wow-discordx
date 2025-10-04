@@ -16,7 +16,7 @@ export class Example {
       type: ApplicationCommandOptionType.String,
     })
     what: string,
-    interaction: CommandInteraction,
+    interaction: CommandInteraction
   ): Promise<void> {
     await interaction.reply(what);
   }
@@ -32,7 +32,7 @@ export class Example {
       type: ApplicationCommandOptionType.String,
     })
     what: string,
-    interaction: CommandInteraction,
+    interaction: CommandInteraction
   ): Promise<void> {
     await interaction.reply(what);
   }
